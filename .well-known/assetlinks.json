@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.igonro.troulagames",
+    "sha256_cert_fingerprints": [
+      "90:5D:FC:C5:18:CA:0B:3D:47:F5:6A:97:AA:45:4F:B3:07:C3:D2:05:3C:4E:93:B1:B4:5D:59:7F:1F:EF:BC:01"
+    ]
+  }
+}]
